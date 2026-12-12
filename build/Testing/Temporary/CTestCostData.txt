@@ -1,0 +1,23 @@
+ArrayTest.Constructors 1 0.0114681
+ArrayTest.Insert 1 0.0103981
+ArrayTest.IndexedInsert 1 0.0109307
+ArrayTest.Grow 1 0.0118843
+ArrayTest.Remove 1 0.0113401
+ArrayTest.IndexOperator 1 0.0121862
+ArrayTest.Strings 1 0.0107131
+ArrayTest.InsertSelfReference 1 0.0112182
+ArrayTest.CopyConstructor 1 0.0109652
+ArrayTest.CopyAssignment 1 0.0110894
+ArrayTest.MoveConstructor 1 0.0112791
+ArrayTest.MoveAssignment 1 0.011157
+ArrayTest.SelfAssignment 1 0.0112494
+ArrayTest.ObjectLifetime 1 0.011135
+ArrayTest.MovableElements 1 0.0121302
+ArrayTest.UnmovableElements 1 0.0112655
+ArrayTest.Iterator 1 0.0109888
+ArrayTest.ReverseIterator 1 0.0107497
+ArrayTest.ConstIterator 1 0.0113397
+ArrayTest.ReverseConstIterator 1 0.0110195
+ArrayTest.EmptyIterators 1 0.010727
+ArrayTest.SingleElementIterators 1 0.0110908
+---

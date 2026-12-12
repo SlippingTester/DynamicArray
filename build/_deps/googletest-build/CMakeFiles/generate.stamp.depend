@@ -1,0 +1,19 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeCInformation.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeCommonLanguageInclude.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeDependentOption.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeLanguageInformation.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Compiler/MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Compiler/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/GNUInstallDirs.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Internal/CMakeCLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Internal/CMakeCommonLinkerInformation.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Linker/MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Linker/MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Linker/Windows-MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Linker/Windows-MSVC.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-MSVC-C.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake
+D:/ITMO/ALGORITHM/DynamicArray/build/CMakeFiles/4.5.1/CMakeCCompiler.cmake
+D:/ITMO/ALGORITHM/DynamicArray/build/_deps/googletest-src/CMakeLists.txt

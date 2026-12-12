@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\ITMO\ALGORITHM\DynamicArray\build\_deps\googletest-subbuild\CMakeFiles\0c2b4ed29c9a469022a683863de5deb4\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6D9CABF5-DC46-364A-8DDE-69F157113E12}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

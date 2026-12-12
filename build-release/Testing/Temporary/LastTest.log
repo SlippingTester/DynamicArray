@@ -1,0 +1,597 @@
+Start testing: Dec 12 03:00 RTZ 2 (çèìà)
+----------------------------------------------------------
+1/22 Testing: ArrayTest.Constructors
+1/22 Test: ArrayTest.Constructors
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.Constructors" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.Constructors" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.Constructors
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.Constructors
+[       OK ] ArrayTest.Constructors (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.Constructors" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.Constructors" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/22 Testing: ArrayTest.Insert
+2/22 Test: ArrayTest.Insert
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.Insert" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.Insert" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.Insert
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.Insert
+[       OK ] ArrayTest.Insert (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.Insert" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.Insert" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/22 Testing: ArrayTest.IndexedInsert
+3/22 Test: ArrayTest.IndexedInsert
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.IndexedInsert" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.IndexedInsert" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.IndexedInsert
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.IndexedInsert
+[       OK ] ArrayTest.IndexedInsert (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.IndexedInsert" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.IndexedInsert" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/22 Testing: ArrayTest.Grow
+4/22 Test: ArrayTest.Grow
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.Grow" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.Grow" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.Grow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.Grow
+[       OK ] ArrayTest.Grow (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.Grow" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.Grow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/22 Testing: ArrayTest.Remove
+5/22 Test: ArrayTest.Remove
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.Remove" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.Remove" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.Remove
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.Remove
+[       OK ] ArrayTest.Remove (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.Remove" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.Remove" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/22 Testing: ArrayTest.IndexOperator
+6/22 Test: ArrayTest.IndexOperator
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.IndexOperator" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.IndexOperator" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.IndexOperator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.IndexOperator
+[       OK ] ArrayTest.IndexOperator (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.IndexOperator" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.IndexOperator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/22 Testing: ArrayTest.Strings
+7/22 Test: ArrayTest.Strings
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.Strings" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.Strings" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.Strings
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.Strings
+[       OK ] ArrayTest.Strings (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.Strings" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.Strings" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/22 Testing: ArrayTest.InsertSelfReference
+8/22 Test: ArrayTest.InsertSelfReference
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.InsertSelfReference" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.InsertSelfReference" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.InsertSelfReference
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.InsertSelfReference
+[       OK ] ArrayTest.InsertSelfReference (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.InsertSelfReference" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.InsertSelfReference" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/22 Testing: ArrayTest.CopyConstructor
+9/22 Test: ArrayTest.CopyConstructor
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.CopyConstructor" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.CopyConstructor" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.CopyConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.CopyConstructor
+[       OK ] ArrayTest.CopyConstructor (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.CopyConstructor" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.CopyConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/22 Testing: ArrayTest.CopyAssignment
+10/22 Test: ArrayTest.CopyAssignment
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.CopyAssignment" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.CopyAssignment" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.CopyAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.CopyAssignment
+[       OK ] ArrayTest.CopyAssignment (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.CopyAssignment" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.CopyAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/22 Testing: ArrayTest.MoveConstructor
+11/22 Test: ArrayTest.MoveConstructor
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.MoveConstructor" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.MoveConstructor" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.MoveConstructor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.MoveConstructor
+[       OK ] ArrayTest.MoveConstructor (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.MoveConstructor" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.MoveConstructor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/22 Testing: ArrayTest.MoveAssignment
+12/22 Test: ArrayTest.MoveAssignment
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.MoveAssignment" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.MoveAssignment" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.MoveAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.MoveAssignment
+[       OK ] ArrayTest.MoveAssignment (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.MoveAssignment" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.MoveAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/22 Testing: ArrayTest.SelfAssignment
+13/22 Test: ArrayTest.SelfAssignment
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.SelfAssignment" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.SelfAssignment" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.SelfAssignment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.SelfAssignment
+[       OK ] ArrayTest.SelfAssignment (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.SelfAssignment" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.SelfAssignment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/22 Testing: ArrayTest.ObjectLifetime
+14/22 Test: ArrayTest.ObjectLifetime
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.ObjectLifetime" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.ObjectLifetime" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.ObjectLifetime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.ObjectLifetime
+[       OK ] ArrayTest.ObjectLifetime (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.ObjectLifetime" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.ObjectLifetime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/22 Testing: ArrayTest.MovableElements
+15/22 Test: ArrayTest.MovableElements
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.MovableElements" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.MovableElements" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.MovableElements
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.MovableElements
+[       OK ] ArrayTest.MovableElements (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.MovableElements" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.MovableElements" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/22 Testing: ArrayTest.UnmovableElements
+16/22 Test: ArrayTest.UnmovableElements
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.UnmovableElements" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.UnmovableElements" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.UnmovableElements
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.UnmovableElements
+[       OK ] ArrayTest.UnmovableElements (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.UnmovableElements" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.UnmovableElements" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/22 Testing: ArrayTest.Iterator
+17/22 Test: ArrayTest.Iterator
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.Iterator" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.Iterator" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.Iterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.Iterator
+[       OK ] ArrayTest.Iterator (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.Iterator" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.Iterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/22 Testing: ArrayTest.ReverseIterator
+18/22 Test: ArrayTest.ReverseIterator
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.ReverseIterator" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.ReverseIterator" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.ReverseIterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.ReverseIterator
+[       OK ] ArrayTest.ReverseIterator (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.ReverseIterator" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.ReverseIterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/22 Testing: ArrayTest.ConstIterator
+19/22 Test: ArrayTest.ConstIterator
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.ConstIterator" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.ConstIterator" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.ConstIterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.ConstIterator
+[       OK ] ArrayTest.ConstIterator (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.ConstIterator" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.ConstIterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/22 Testing: ArrayTest.ReverseConstIterator
+20/22 Test: ArrayTest.ReverseConstIterator
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.ReverseConstIterator" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.ReverseConstIterator" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.ReverseConstIterator
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.ReverseConstIterator
+[       OK ] ArrayTest.ReverseConstIterator (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.ReverseConstIterator" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.ReverseConstIterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/22 Testing: ArrayTest.EmptyIterators
+21/22 Test: ArrayTest.EmptyIterators
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.EmptyIterators" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.EmptyIterators" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.EmptyIterators
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.EmptyIterators
+[       OK ] ArrayTest.EmptyIterators (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.EmptyIterators" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.EmptyIterators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/22 Testing: ArrayTest.SingleElementIterators
+22/22 Test: ArrayTest.SingleElementIterators
+Command: "D:/ITMO/ALGORITHM/DynamicArray/build-release/Release/ArrayTest.exe" "--gtest_filter=ArrayTest.SingleElementIterators" "--gtest_also_run_disabled_tests"
+Directory: D:/ITMO/ALGORITHM/DynamicArray/build-release
+"ArrayTest.SingleElementIterators" start time: Dec 12 03:00 RTZ 2 (çèìà)
+Output:
+----------------------------------------------------------
+Running main() from D:\ITMO\ALGORITHM\DynamicArray\build-release\_deps\googletest-src\googletest\src\gtest_main.cc
+Note: Google Test filter = ArrayTest.SingleElementIterators
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ArrayTest
+[ RUN      ] ArrayTest.SingleElementIterators
+[       OK ] ArrayTest.SingleElementIterators (0 ms)
+[----------] 1 test from ArrayTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ArrayTest.SingleElementIterators" end time: Dec 12 03:00 RTZ 2 (çèìà)
+"ArrayTest.SingleElementIterators" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 12 03:00 RTZ 2 (çèìà)

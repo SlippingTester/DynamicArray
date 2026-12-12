@@ -1,0 +1,122 @@
+{
+  "tests": 22,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ArrayTest",
+      "tests": 22,
+      "testsuite": [
+        {
+          "name": "Constructors",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 8
+        },
+        {
+          "name": "Insert",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 15
+        },
+        {
+          "name": "IndexedInsert",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 26
+        },
+        {
+          "name": "Grow",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 39
+        },
+        {
+          "name": "Remove",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 50
+        },
+        {
+          "name": "IndexOperator",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 69
+        },
+        {
+          "name": "Strings",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 81
+        },
+        {
+          "name": "InsertSelfReference",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 99
+        },
+        {
+          "name": "CopyConstructor",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 116
+        },
+        {
+          "name": "CopyAssignment",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 131
+        },
+        {
+          "name": "MoveConstructor",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 147
+        },
+        {
+          "name": "MoveAssignment",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 163
+        },
+        {
+          "name": "SelfAssignment",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 181
+        },
+        {
+          "name": "ObjectLifetime",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 196
+        },
+        {
+          "name": "MovableElements",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 218
+        },
+        {
+          "name": "UnmovableElements",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 231
+        },
+        {
+          "name": "Iterator",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 246
+        },
+        {
+          "name": "ReverseIterator",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 267
+        },
+        {
+          "name": "ConstIterator",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 288
+        },
+        {
+          "name": "ReverseConstIterator",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 303
+        },
+        {
+          "name": "EmptyIterators",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 318
+        },
+        {
+          "name": "SingleElementIterators",
+          "file": "D:\\ITMO\\ALGORITHM\\DynamicArray\\tests\\ArrayTest.cpp",
+          "line": 327
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+if(EXISTS "D:/ITMO/ALGORITHM/DynamicArray/build-release/ArrayTest_e3b0c442_RelWithDebInfo_tests.cmake")
+  include("D:/ITMO/ALGORITHM/DynamicArray/build-release/ArrayTest_e3b0c442_RelWithDebInfo_tests.cmake")
+else()
+  add_test(ArrayTest_NOT_BUILT ArrayTest_NOT_BUILT)
+endif()

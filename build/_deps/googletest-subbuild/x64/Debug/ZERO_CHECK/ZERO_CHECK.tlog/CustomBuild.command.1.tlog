@@ -1,0 +1,10 @@
+^D:\ITMO\ALGORITHM\DYNAMICARRAY\BUILD\_DEPS\GOOGLETEST-SUBBUILD\CMAKEFILES\0C2B4ED29C9A469022A683863DE5DEB4\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/ITMO/ALGORITHM/DynamicArray/build/_deps/googletest-subbuild -BD:/ITMO/ALGORITHM/DynamicArray/build/_deps/googletest-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/ITMO/ALGORITHM/DynamicArray/build/_deps/googletest-subbuild/googletest-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

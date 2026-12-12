@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/ITMO/ALGORITHM/DynamicArray/build-release/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

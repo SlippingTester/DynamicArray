@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "DynamicArray\\x64\\Debug\\Array.h.obj.dt.obj",
+            "outputs": [
+                "DynamicArray\\x64\\Debug\\Array.h.obj.dt.module.json",
+                "DynamicArray\\x64\\Debug\\Array.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}

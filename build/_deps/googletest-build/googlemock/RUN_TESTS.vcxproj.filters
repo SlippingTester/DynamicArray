@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\ITMO\ALGORITHM\DynamicArray\build\CMakeFiles\a72878e8535444b76f3ec0a427a9cf38\RUN_TESTS_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9F184877-0B3F-3C71-B6A6-4FE8806D1A0F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
